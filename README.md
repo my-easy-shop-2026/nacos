@@ -1,4 +1,4 @@
-# linkpay-nacos
+# nacos
 
 ## quick start
 執行
